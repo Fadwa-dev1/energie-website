@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <!-- BASE -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO TITLE -->
+  <title>ENERGIE.MA | Électricité, Télécom & Énergie Solaire au Maroc</title>
+
+  <!-- SEO DESCRIPTION -->
+  <meta name="description" content="ENERGIE.MA est une entreprise spécialisée en électricité, télécommunications et énergie solaire au Maroc. Solutions fiables, innovantes et durables.">
+
+  <!-- SEO KEYWORDS -->
+  <meta name="keywords" content="électricité Maroc, installation électrique Casablanca, panneaux solaires Maroc, télécommunications Maroc">
+
+  <!-- AUTHOR -->
+  <meta name="author" content="ENERGIE.MA">
+
+  <!-- FAVICON -->
+  <link rel="icon" href="assets/images/logo.png">
+
+  <!-- OPEN GRAPH (FACEBOOK / LINKEDIN) -->
+  <meta property="og:title" content="ENERGIE.MA - Solutions électriques fiables">
+  <meta property="og:description" content="Entreprise spécialisée en électricité et énergie au Maroc.">
+  <meta property="og:image" content="assets/images/cover.jpg">
+  <meta property="og:type" content="website">
+
+  <!-- GOOGLE FONTS -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- TAILWIND -->
+  <script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <!-- TAILWIND CONFIG -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#c12126',
+            dark: '#181b1e'
+          }
+        }
+      }
+    }
+  </script>
+
+ <link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+<body>
+    
+<!-- TOPBAR -->
+<div class="bg-gray-100 text-gray-600 text-xs">
+  <div class="max-w-7xl mx-auto flex justify-end items-center px-6 py-1 gap-4">
+
+    <div class="relative group cursor-pointer">
+      <span class="hover:text-black">
+        Langue ▾
+      </span>
+
+      <div class="absolute right-0 hidden group-hover:block bg-white shadow mt-1 rounded w-28">
+        <a href="#" class="block px-3 py-1 hover:bg-gray-100">Français</a>
+        <a href="#" class="block px-3 py-1 hover:bg-gray-100">English</a>
+      </div>
+    </div>
+
+    <div class="w-px h-3 bg-gray-300"></div>
+
+    <div class="flex items-center gap-3">
+      <a href="#" class="hover:text-black">in</a>
+      <a href="#" class="hover:text-black">f</a>
+    </div>
+
+  </div>
+</div>
+
+<!-- HEADER -->
+<header class="bg-gray-100 border-b -mt-1">
+  <div class="max-w-7xl mx-auto flex items-center justify-between px-6 py-2">
+
+    <!-- LOGO -->
+    <div class="flex items-center relative -top-2 ml-3">
+      <img src="assets/images/logo.png" class="h-12 md:h-14 object-contain">
+    </div>
+
+    <!-- MENU -->
+    <nav class="hidden md:flex items-center gap-6 text-gray-700 font-medium mx-auto">
+      <a href="#" class="hover:text-primary uppercase">QUI SOMMES-NOUS</a>
+      <a href="#" class="hover:text-primary uppercase">Activités</a>
+      <a href="#" class="hover:text-primary uppercase">Réalisations</a>
+      <a href="#" class="hover:text-primary uppercase">Talents</a>
+      <a href="#" class="hover:text-primary uppercase">Publications</a>
+      <a href="#" class="hover:text-primary uppercase">Contact</a>
+    </nav>
+    <button id="menu-btn" class="md:hidden inline-flex items-center justify-center p-2 rounded-md text-gray-700 hover:bg-gray-200 focus:outline-none focus:ring-2 focus:ring-primary">
+      <span class="sr-only">Ouvrir le menu</span>
+      <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+    </button>
+
+  </div>
+
+  <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-200">
+    <div class="max-w-7xl mx-auto px-6 py-4 space-y-3">
+      <a href="#" class="block text-gray-700 font-medium uppercase hover:text-primary">QUI SOMMES-NOUS</a>
+      <a href="#" class="block text-gray-700 font-medium uppercase hover:text-primary">Activités</a>
+      <a href="#" class="block text-gray-700 font-medium uppercase hover:text-primary">Réalisations</a>
+      <a href="#" class="block text-gray-700 font-medium uppercase hover:text-primary">Talents</a>
+      <a href="#" class="block text-gray-700 font-medium uppercase hover:text-primary">Publications</a>
+      <a href="#" class="block text-gray-700 font-medium uppercase hover:text-primary">Contact</a>
+      <div class="pt-3 border-t border-gray-200 flex items-center gap-4">
+        <a href="#" class="text-gray-700 hover:text-black">in</a>
+        <a href="#" class="text-gray-700 hover:text-black">f</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="relative h-[85vh] overflow-hidden">
+<div class="slide active">
+  <img src="assets/images/hero1.png" class="bg-img">
+  <div class="overlay"></div>
+
+  <div class="content-center">
+    <h1>Solutions électriques & énergétiques</h1>
+    <a href="services.html " style="color: black;">Découvrir</a>
+  </div>
+</div>
+
+<div class="slide">
+  <img src="assets/images/hero2.jpg" class="bg-img">
+  <div class="overlay-dark"></div>
+
+  <div class="content-left">
+  <h1>Nos réalisations parlent pour nous</h1>
+<p>Projets électriques et énergétiques réalisés à grande échelle.</p>
+<a href="projects.html" style="color: black;">Explorer nos projets</a>
+  </div>
+</div>
+
+
+
+
+<!-- SLIDE 3 -->
+<div class="slide">
+  <img src="assets/images/hero3.jpg" class="bg-img">
+  <div class="overlay"></div>
+
+  <div class="content-center">
+    <h1>Un projet ? Parlons-en</h1>
+    <p>Notre équipe vous accompagne avec des solutions rapides et adaptées.</p>
+    <a href="contact.html" style="color: black;">Contact rapide</a>
+  </div>
+</div>
+
+
+<!-- SLIDE 4 -->
+<div class="slide">
+  <img src="assets/images/hero4.png" class="bg-img">
+  <div class="overlay"></div>
+
+  <div class="content-left">
+    <h1>Donnez vie à votre projet énergétique</h1>
+    <p>Des solutions fiables, rapides et adaptées à vos besoins professionnels.</p>
+
+    <div class="btn-group">
+      <a href="contact.html" class="btn-primary"  >Demander un devis</a>
+      <a href="services.html" class="btn-secondary" style="color: black;">Nos services</a>
+    </div>
+  </div>
+</div>
+
+  <!-- ARROWS -->
+  <button onclick="prevSlide()" class="arrow left">❮</button>
+  <button onclick="nextSlide()" class="arrow right">❯</button>
+
+  <div class="dots">
+  <span class="dot active" onclick="showSlide(0)"></span>
+  <span class="dot" onclick="showSlide(1)"></span>
+  <span class="dot" onclick="showSlide(2)"></span>
+  <span class="dot" onclick="showSlide(3)"></span>
+</div>
+</section>
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>

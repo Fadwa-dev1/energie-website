@@ -1,0 +1,163 @@
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+    body {
+  font-family: 'Poppins', sans-serif;
+}
+
+
+  /* overlay plus sombre pour image forte */
+.overlay-dark {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    rgba(0,0,0,0.7),
+    rgba(0,0,0,0.2)
+  );
+}
+
+/* contenu à gauche */
+.content-left {
+  position: absolute;
+  left: 80px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: white;
+  max-width: 600px;
+}
+
+/* titre */
+.content-left h1 {
+  font-size: 2.8rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+/* texte */
+.content-left p {
+  margin-bottom: 20px;
+  opacity: 0.9;
+}
+
+/* bouton */
+.content-left a {
+  background: #e30613;
+  padding: 12px 28px;
+  color: white;
+  border-radius: 4px;
+}
+
+
+
+  .content-center {
+  position: absolute;
+  inset: 0;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* centre vertical */
+  align-items: center;     /* centre horizontal */
+
+  text-align: center;
+  color: white;
+
+  padding: 0 20px;
+}
+
+/* TITRE */
+.content-center h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+/* TEXTE */
+.content-center p {
+  font-size: 1.1rem;
+  margin-bottom: 25px;
+  max-width: 600px;
+}
+
+/* BOUTON */
+.content-center a {
+  background: #e11d2e; /* rouge pro */
+  color: white;
+  padding: 12px 28px;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.content-center a:hover {
+  background: #b91c1c;
+  transform: translateY(-2px);
+}
+
+
+  .content-left {
+  position: absolute;
+  top: 50%;
+  left: 80px; /* 🔥 espace depuis le bord */
+
+  transform: translateY(-50%);
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  text-align: left;
+  color: white;
+
+  max-width: 550px;
+}
+
+/* TITRE */
+.content-left h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+/* TEXTE */
+.content-left p {
+  font-size: 1.1rem;
+  margin-bottom: 25px;
+  opacity: 0.9;
+}
+
+/* BOUTONS */
+.btn-group {
+  display: flex;
+  gap: 15px;
+}
+
+/* BTN PRINCIPAL */
+.btn-primary {
+  background: #e11d2e;
+  color: white;
+  padding: 12px 28px;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background: #b91c1c;
+}
+
+/* BTN SECONDAIRE */
+.btn-secondary {
+  border: 2px solid black;
+  color: black;
+  padding: 12px 28px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.btn-secondary:hover {
+  background: black;
+  color: black;
+}
+
+
